@@ -126,9 +126,12 @@ console.log('script.js loaded — theme toggle, character counter, project filte
 const PROJECTS_KEY = 'portfolio-projects';
 
 const defaultMyProjects = [
-  { id: 1, title: 'Portfolio Site', description: 'This site — built with Bootstrap 5 and vanilla JS', category: 'web' },
-  { id: 2, title: 'Weather App', description: 'Fetches a live forecast from a public API', category: 'app' },
-  { id: 3, title: 'Logo Concepts', description: 'A set of logo explorations for a branding assignment', category: 'design' },
+  { id: 1, title: 'Fundamentals-of-WEB-technologies', description: 'Main coursework repo for the Fundamentals of Web Technologies course', category: 'web' },
+  { id: 2, title: 'homework-3', description: 'HTML/CSS layout assignment — Lecture 3', category: 'web' },
+  { id: 3, title: 'homework-4', description: 'HTML/CSS assignment — Lecture 4', category: 'web' },
+  { id: 4, title: 'homework-5', description: 'HTML/CSS assignment — Lecture 5', category: 'web' },
+  { id: 5, title: 'homework-6', description: 'Contact form with client-side validation — Lecture 6', category: 'web' },
+  { id: 6, title: 'hw7', description: 'Theme toggle, character counter, project filter — Lecture 7', category: 'web' },
 ];
 
 // --- Load/save helpers -------------------------------------------------
